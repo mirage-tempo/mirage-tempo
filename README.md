@@ -15,6 +15,4 @@ $\color{orange}{links}$</summary>
 <img width="20" src="https://files.catbox.moe/xu3xhx.png"> no DNI list 𝜗ৎ c+h is ok!!</summary> <img width="20" src="https://files.catbox.moe/7sy6jb.png">
 
 <p align="center">
-hey wait feed my child..!
-<p align="center"> <a href=https://tamanotchi.world/28952c>tamanotchi</a>
-
+#ilovegrangeruser
